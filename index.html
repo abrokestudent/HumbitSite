@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Silkscreen&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
@@ -102,11 +102,12 @@
         <span class="sprite ico item" aria-hidden="true" style="--img:url(assets/sprites/Item_Icons.png);--start:13"></span>
         <h4>Three Surges</h4>
         <p>Kip triples his power for three rounds. Roxy plants her board and the party only takes 30% damage. Milo hacks the enemy so it loses its turn. Bosses are built so you'll need all three.</p>
+        <p>Milo also has <b>DEBUG</b>: once a fight, he patches the whole party for 40% of their HP and gets anyone who's down back on their feet.</p>
       </article>
       <article class="panel expect">
         <span class="sprite ico star" aria-hidden="true" style="--img:url(assets/sprites/SaveStar_spritesheet.png)"></span>
         <h4>Places to go</h4>
-        <p>Oakhaven and Maple Lane. Your school. The Static Zone, inside the signal. Neo-Oakhaven in 2099. The Data Highway, where the traffic is made of light. The Arcade Core, the inside of a giant arcade machine. And something above the clouds.</p>
+        <p>Oakhaven and Maple Lane. Your school. The Static Zone, inside the signal. Neo-Oakhaven in 2099. The Data Highway, where the traffic is made of light. The Arcade Core, the inside of a giant arcade machine. Something above the clouds. A town where the cars talk. And a carnival that only opens at midnight.</p>
       </article>
       <article class="panel expect">
         <span class="sprite ico item" aria-hidden="true" style="--img:url(assets/sprites/Item_Icons.png);--start:4"></span>
@@ -149,7 +150,7 @@
   <!-- ===================== WORLDS & ZONES ===================== -->
   <section id="worlds" class="section">
     <h2 class="section-title">Worlds Inside the Signal</h2>
-    <p class="intro">What starts on Main Street in Oakhaven climbs through ten distinct worlds—each with its own environmental hazard, puzzle mechanic, sidequest NPCs, and boss.</p>
+    <p class="intro">What starts on Main Street in Oakhaven climbs through eleven distinct worlds—each with its own environmental hazard, puzzle mechanic, sidequest NPCs, and boss.</p>
 
     <div class="expect-grid">
       <article class="panel expect">
@@ -196,6 +197,14 @@
           <p>A parked red sports car named <b>Gridlock</b> who loved being awake so much he froze every light on red so nobody could ever drive away. Call him "just a car" and he unfolds into a towering robot.</p>
         </details>
       </article>
+      <article class="panel expect world-final">
+        <h4>11. The Midnight Carnival</h4>
+        <p>The last stop, and the hardest level in the game. Gusts across the boardwalk, bumper cars that don't stop, a funhouse where the mirrors flip left and right, and trick floors that drop out from under you. Win three Star Tickets to open the big top. Find all five Golden Tickets for Lucky's top shelf.</p>
+        <details class="spoiler">
+          <summary>⚠ Spoiler Alert: Who's in the big top?</summary>
+          <p><b>The Ringmaster</b>, doing his show for a crowd of cardboard cutouts, every night, since the signal came. Five acts. Nobody has ever clapped. Beat him and the club finally gets to go home.</p>
+        </details>
+      </article>
     </div>
   </section>
 
@@ -218,7 +227,7 @@
       <article class="card panel">
         <div class="stage"><div class="sprite idle flip" style="--img:url(assets/sprites/Milo_spritesheet.png)"></div></div>
         <h4>Milo</h4><p class="role green">Age 11 · Male (He/Him) · The one with a theory</p>
-        <p>11-year-old radio whiz. Noticed the static repeats every eleven seconds before anyone else did. Carries fourteen pencils, sharpened. Can get inside a signal.</p>
+        <p>11-year-old radio whiz. Noticed the static repeats every eleven seconds before anyone else did. Carries fourteen pencils, sharpened. Can get inside a signal, and can patch his friends back up when it goes wrong.</p>
       </article>
     </div>
 
@@ -236,8 +245,8 @@
       </article>
       <article class="card panel surge-card milo">
         <div class="stage"><div class="sprite surge flip" style="--img:url(assets/sprites/Milo_Surge_spritesheet.png)"></div></div>
-        <h4>Hack</h4><p class="role green">Enemy skips its turn</p>
-        <p>Milo gets into the enemy's signal and cuts it off. Twice a fight. Bosses are harder to get into: once.</p>
+        <h4>Hack &amp; Debug</h4><p class="role green">Enemy skips its turn · Party +40% HP</p>
+        <p>Milo gets into the enemy's signal and cuts it off. Twice a fight. Bosses are harder to get into: once. When the club is hurting, he finds the bug and patches everyone. Nobody stays down on his watch.</p>
       </article>
     </div>
 
@@ -272,6 +281,11 @@
         <div class="stage"><div class="sprite npc" style="--img:url(assets/sprites/NPCs_Motorvale.png);--sw:384;--start:2"></div></div>
         <h4>Zippy</h4><p class="role pink">Hatchback, Motorvale</p>
         <p>Small, fast, and missing a hubcap. Feels naked about it. Would like it back, please.</p>
+      </article>
+      <article class="card panel">
+        <div class="stage"><div class="sprite npc" style="--img:url(assets/sprites/NPCs_Carnival.png);--sw:288;--start:2"></div></div>
+        <h4>Lucky</h4><p class="role gold">Goldfish, Midnight Carnival</p>
+        <p>Runs the prize stand from inside a bag of water. Bring him Golden Tickets. The top shelf has been up there since opening night. It hums.</p>
       </article>
     </div>
 
@@ -324,6 +338,20 @@
         <details class="spoiler" id="gridlock-spoiler">
           <summary>⚠ Spoiler Alert: Click to reveal</summary>
           <p>He's a red sports car who woke up for one day, loved it, and froze every traffic light on red so nobody could ever drive away. Call him "just a car" and he stands up into a robot.</p>
+        </details>
+      </article>
+      <article class="card panel villain">
+        <div class="stage"><div class="sprite enemy" style="--img:url(assets/sprites/Balloon_Dog_spritesheet.png)"></div></div>
+        <h4>Balloon Dog</h4><p class="role red">Midnight Carnival</p>
+        <p>"Squeak." (It means thank you. It also means hello, goodbye, and "I'm a balloon.")</p>
+      </article>
+      <article class="card panel villain">
+        <div class="stage"><div class="sprite king" style="--img:url(assets/sprites/Ringmaster_spritesheet.png)"></div></div>
+        <h4>The Ringmaster</h4><p class="role red">The final show</p>
+        <p>"LAAADIES AND GENTLEMEN! Children of ALL ages!"</p>
+        <details class="spoiler">
+          <summary>⚠ Spoiler Alert: Click to reveal</summary>
+          <p>"Every night, a full house. Not one of them ever left early. Not one of them ever clapped, either." The strongest boss in the game: five acts, and the last fight before the ending.</p>
         </details>
       </article>
     </div>
