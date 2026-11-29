@@ -126,6 +126,52 @@ b { color: var(--wood-dark); }
   font-size: 14px;
   box-shadow: 0 0 0 3px var(--wood-dark);
 }
+.spoiler {
+  margin-top: 10px;
+  padding: 6px 10px;
+  background: rgba(217, 56, 74, 0.10);
+  border: 2px dashed var(--red);
+  text-align: left;
+  font-size: 15px;
+}
+.spoiler summary {
+  cursor: pointer;
+  font-family: "Silkscreen", monospace;
+  font-size: 12px;
+  color: var(--red);
+  user-select: none;
+}
+.spoiler p {
+  margin: 6px 0 2px !important;
+  font-size: 15px !important;
+}
+.spoiler-banner {
+  margin-top: 22px;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  background: #fff3f4;
+  border-left: 8px solid var(--red);
+}
+.spoiler-banner p { margin: 0; font-size: 17px; flex: 1 1 320px; }
+.spoiler-banner b { color: var(--red); font-family: "Silkscreen", monospace; font-size: 15px; }
+body.spoilers-hidden #worlds .expect-grid,
+body.spoilers-hidden .surge-card,
+body.spoilers-hidden .villain,
+body.spoilers-hidden #biscuit .biscuit {
+  filter: blur(10px);
+  user-select: none;
+  transition: filter .2s ease;
+}
+body.spoilers-hidden #worlds .expect-grid:hover,
+body.spoilers-hidden .surge-card:hover,
+body.spoilers-hidden .villain:hover,
+body.spoilers-hidden #biscuit .biscuit:hover {
+  filter: blur(0);
+}
 .blink { animation: blink 1s steps(1) infinite; color: var(--red); }
 @keyframes blink { 50% { opacity: 0; } }
 

@@ -60,6 +60,11 @@
       <div id="countdown" class="countdown" aria-live="polite">Launching December 25, 2026 · 3:00 PM EST</div>
     </div>
 
+    <div class="panel spoiler-banner" role="note">
+      <p><b>⚠ SPOILER ALERT:</b> This page shows late-game worlds, bosses, Surge forms, and transformations from Static Bound. If you want to go in blind on December 25, you can blur all spoilers below!</p>
+      <button type="button" id="toggle-spoilers" class="btn small">Hide Spoilers</button>
+    </div>
+
     <!-- teaser -->
     <h3 class="sub">Teaser</h3>
     <div class="panel trailer">
@@ -185,7 +190,11 @@
       </article>
       <article class="panel expect world-final">
         <h4>10. Motorvale</h4>
-        <p>The last of the signal ran downhill and into every car radio in town. Now the cars talk, and a red sports car named <b>Gridlock</b> has locked every traffic light on red so nobody can ever drive away from him. Cross the streets between the honking, switch three signal boxes back to green, and open his garage—where "just a car" unfolds into a towering robot.</p>
+        <p>The last of the signal ran downhill and into every car radio in town. Now the cars talk, every traffic light is stuck on red, and nobody can leave. Cross the streets between the honking, switch three signal boxes back to green, and open the garage at the top of town.</p>
+        <details class="spoiler">
+          <summary>⚠ Spoiler Alert: What's in the garage?</summary>
+          <p>A parked red sports car named <b>Gridlock</b> who loved being awake so much he froze every light on red so nobody could ever drive away. Call him "just a car" and he unfolds into a towering robot.</p>
+        </details>
       </article>
     </div>
   </section>
@@ -308,10 +317,14 @@
         <h4>The First Broadcast</h4><p class="role red">Channel 00</p>
         <p>"Good evening, Oakhaven. If I sign off, who will fill the quiet?"</p>
       </article>
-      <article class="card panel villain">
-        <div class="stage"><div class="sprite king" style="--img:url(assets/sprites/Gridlock_Car_spritesheet.png);--sw:1024;--n:16;--spd:.16s"></div></div>
-        <h4>Gridlock</h4><p class="role red">Motorvale · Final Boss</p>
-        <p>A red sports car who woke up for one day, loved it, and froze every traffic light in Motorvale on red so nobody could ever drive away. Call him "just a car" and he stands up into a robot.</p>
+      <article class="card panel villain" id="gridlock-card">
+        <div class="stage"><div id="gridlock-sprite" class="sprite king" style="--img:url(assets/sprites/Gridlock_Car_spritesheet.png);--sw:1024;--n:4;--spd:.3s"></div></div>
+        <h4>Gridlock</h4><p class="role red">Motorvale</p>
+        <p>"Is that the boss?" "Pfft. It's just a car."</p>
+        <details class="spoiler" id="gridlock-spoiler">
+          <summary>⚠ Spoiler Alert: Click to reveal</summary>
+          <p>He's a red sports car who woke up for one day, loved it, and froze every traffic light on red so nobody could ever drive away. Call him "just a car" and he stands up into a robot.</p>
+        </details>
       </article>
     </div>
   </section>
@@ -541,6 +554,24 @@
   }
   updateCountdown();
   setInterval(updateCountdown, 1000);
+
+  // Gridlock spoiler toggle: parked car (4 frames) until opened, then 16-frame robot transformation
+  const gSpoiler = document.getElementById('gridlock-spoiler');
+  const gSprite = document.getElementById('gridlock-sprite');
+  if (gSpoiler && gSprite) {
+    gSpoiler.addEventListener('toggle', () => {
+      gSprite.style.setProperty('--n', gSpoiler.open ? '16' : '4');
+      gSprite.style.setProperty('--spd', gSpoiler.open ? '.16s' : '.3s');
+    });
+  }
+  // Site-wide spoiler blur toggle
+  const toggleSpoilersBtn = document.getElementById('toggle-spoilers');
+  if (toggleSpoilersBtn) {
+    toggleSpoilersBtn.addEventListener('click', () => {
+      const hidden = document.body.classList.toggle('spoilers-hidden');
+      toggleSpoilersBtn.textContent = hidden ? 'Show Spoilers' : 'Hide Spoilers';
+    });
+  }
 </script>
 </body>
 </html>
