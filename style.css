@@ -243,3 +243,26 @@ b { color: var(--wood-dark); }
 @media (prefers-reduced-motion: reduce) {
   .sprite, .walk-scene, .hero-logo, .blink { animation: none; }
 }
+
+/* ---------------- teaser video ---------------- */
+.video { position: relative; aspect-ratio: 16 / 9; background: var(--night); }
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* ---------------- biscuit ---------------- */
+.biscuit { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 28px; padding: 22px; align-items: center; }
+.biscuit-stages { display: flex; align-items: flex-end; justify-content: center; gap: 12px; }
+.biscuit-stages figure { margin: 0; text-align: center; flex: 1; }
+.biscuit-stages figcaption { font-family: "Silkscreen", monospace; font-size: 15px; margin-top: 8px; }
+.biscuit-stages .stage.big { height: 200px; background: linear-gradient(#2a2140, #1a142c); border-bottom-color: var(--gold); }
+.biscuit-stages .arrow { font-size: 28px; color: var(--gold); padding-bottom: 60px; }
+.sprite.wolf { --fw: 64; --fh: 64; --sw: 1024; --s: 2.5; --start: 0; --n: 4; --spd: .2s; }
+.stage .sprite.wolf { margin-bottom: calc(-6 * var(--s) * 1px); }
+.biscuit-text .lead { margin: 0 0 12px; text-align: left; }
+.biscuit-text p { margin: 0 0 10px; }
+.biscuit-text h4 { font-family: "Silkscreen", monospace; font-size: 20px; color: var(--wood-dark); margin: 18px 0 6px; }
+.facts { margin: 0 0 10px; padding-left: 22px; }
+.facts li { margin: 4px 0; }
+@media (max-width: 760px) {
+  .biscuit { grid-template-columns: 1fr; }
+  .sprite.wolf { --s: 2; }
+}
