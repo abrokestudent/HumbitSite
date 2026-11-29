@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Humbit · STATIC BOUND</title>
+  <meta name="description" content="Humbit is a one-person indie studio by Darian. First game: STATIC BOUND, a pixel RPG about three kids, a town full of screens, and the king who took them over. Coming to itch.io.">
+  <link rel="icon" href="assets/humbit_logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Silkscreen&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#top">
+    <img src="assets/humbit_logo.png" alt="" class="px brand-logo">
+    <span>Humbit</span>
+  </a>
+  <nav>
+    <a href="#staticbound">Static Bound</a>
+    <a href="#expect">What to Expect</a>
+    <a href="#characters">Characters</a>
+    <a href="#tech">How We Build</a>
+    <a href="#gamedev-tips">2D Game Tips</a>
+    <a href="#about">About Me</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero-card panel">
+      <img src="assets/humbit_logo.png" alt="Humbit logo: a little humming TV" class="px hero-logo">
+      <h1>Humbit</h1>
+      <p class="tagline">A one-person studio making pixel games.</p>
+      <a class="btn" href="#staticbound">See the first game ▸</a>
+    </div>
+    <div class="hero-party" aria-hidden="true">
+      <div class="sprite walk flip" style="--img:url(assets/sprites/Milo_spritesheet.png)"></div>
+      <div class="sprite walk"      style="--img:url(assets/sprites/Roxy_spritesheet.png)"></div>
+      <div class="sprite walk flip" style="--img:url(assets/sprites/Kip_spritesheet.png)"></div>
+    </div>
+  </section>
+
+  <!-- ===================== STATIC BOUND ===================== -->
+  <section id="staticbound" class="section">
+    <div class="game-title panel">
+      <p class="eyebrow">The first game</p>
+      <h2 class="logo-text">STATIC <span>BOUND</span></h2>
+      <p class="lead">One morning, every TV in Oakhaven turns purple and starts to hum.
+        By first period, a voice on the classroom TV says every screen in town belongs to him now.
+        Kip, Roxy and Milo were supposed to go home. They didn't.</p>
+      <p class="soon"><span class="blink">●</span> Coming to itch.io</p>
+    </div>
+
+    <!-- trailer -->
+    <h3 class="sub">Trailer</h3>
+    <div class="panel trailer">
+      <div class="walk-scene" role="img" aria-label="Kip, Roxy and Milo walking down Main Street in Oakhaven">
+        <div class="walk-party">
+          <div class="sprite walk flip" style="--img:url(assets/sprites/Milo_spritesheet.png)"></div>
+          <div class="sprite walk"      style="--img:url(assets/sprites/Roxy_spritesheet.png)"></div>
+          <div class="sprite walk flip" style="--img:url(assets/sprites/Kip_spritesheet.png)"></div>
+        </div>
+      </div>
+      <p class="caption">The full trailer comes later. For now: the club, walking to school on the last normal morning.</p>
+    </div>
+
+    <!-- screenshots -->
+    <h3 class="sub">Screenshots</h3>
+    <div class="gallery">
+      <figure class="shot panel"><img class="px" src="assets/scenes/ingame_mainstreet.png" alt="In-game: the party on Main Street with the HUD"><figcaption>Main Street</figcaption></figure>
+      <figure class="shot panel"><img class="px" src="assets/scenes/oakhaven.png" alt="Oakhaven: Kip's house, the Starlight Arcade and Fizzy Burger Diner"><figcaption>Oakhaven</figcaption></figure>
+      <figure class="shot panel"><img class="px" src="assets/scenes/kips_room.png" alt="Kip's house: bedroom and kitchen, Mom making breakfast"><figcaption>Kip's house</figcaption></figure>
+      <figure class="shot panel"><img class="px" src="assets/scenes/static_zone.png" alt="The Static Zone: the club faces the Static King"><figcaption>The Static Zone</figcaption></figure>
+      <figure class="shot panel"><img class="px" src="assets/scenes/surge_battle.png" alt="Kip in his golden Surge form facing the Static King"><figcaption>Kip goes SURGE</figcaption></figure>
+      <figure class="shot panel"><img class="px" src="assets/scenes/neo_oakhaven.png" alt="Neo-Oakhaven: a futuristic city with robot neighbors"><figcaption>Neo-Oakhaven</figcaption></figure>
+      <figure class="shot panel"><img class="px" src="assets/scenes/data_highway.png" alt="The Data Highway: glowing lanes of data-packet cars, a toll robot, and a closed toll gate"><figcaption>The Data Highway</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ===================== WHAT TO EXPECT ===================== -->
+  <section id="expect" class="section">
+    <h2 class="section-title">What to Expect</h2>
+    <p class="intro">An RPG in the spirit of Earthbound: a small town, a weird threat, three kids, and a lot of people who need a hand along the way.</p>
+
+    <div class="expect-grid">
+      <article class="panel expect">
+        <span class="sprite ico heart" aria-hidden="true" style="--img:url(assets/sprites/SoulHeart_spritesheet.png)"></span>
+        <h4>Fight or spare</h4>
+        <p>Time your swings to hit harder. When enemies attack, you steer a heart through their bullets. Or skip the fight: ACT until they calm down, then SPARE them. Spared enemies stick around and you can talk to them later.</p>
+      </article>
+      <article class="panel expect">
+        <span class="sprite ico item" aria-hidden="true" style="--img:url(assets/sprites/Item_Icons.png);--start:13"></span>
+        <h4>Three Surges</h4>
+        <p>Kip triples his power for three rounds. Roxy plants her board and the party only takes 30% damage. Milo hacks the enemy so it loses its turn. Bosses are built so you'll need all three.</p>
+      </article>
+      <article class="panel expect">
+        <span class="sprite ico star" aria-hidden="true" style="--img:url(assets/sprites/SaveStar_spritesheet.png)"></span>
+        <h4>Places to go</h4>
+        <p>Oakhaven and Maple Lane. Your school. The Static Zone, inside the signal. Neo-Oakhaven in 2099. The Data Highway, where the traffic is made of light. More past that.</p>
+      </article>
+      <article class="panel expect">
+        <span class="sprite ico item" aria-hidden="true" style="--img:url(assets/sprites/Item_Icons.png);--start:4"></span>
+        <h4>Side quests</h4>
+        <p>A mayor who lost his only trophy. A dog who wants one burger. Robot kittens, a lost mouse cursor, a toll booth that can't stop being asked "are you sure?" Most of them pay. All of them mean something to somebody.</p>
+      </article>
+      <article class="panel expect">
+        <span class="sprite ico item" aria-hidden="true" style="--img:url(assets/sprites/Item_Icons.png);--start:5"></span>
+        <h4>Funny, then not</h4>
+        <p>Dry jokes, weird neighbors, a quiz show host who's been alone for forty years. The game is funny until it isn't, then funny again.</p>
+      </article>
+      <article class="panel expect">
+        <span class="sprite ico item" aria-hidden="true" style="--img:url(assets/sprites/Item_Icons.png);--start:14"></span>
+        <h4>Coming to itch.io</h4>
+        <p>Static Bound is coming to itch.io for PC. Follow along here for updates, screenshots and the trailer when it drops.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== CHARACTERS ===================== -->
+  <section id="characters" class="section">
+    <h2 class="section-title">Characters</h2>
+
+    <h3 class="sub">The Club</h3>
+    <div class="cards">
+      <article class="card panel">
+        <div class="stage"><div class="sprite idle flip" style="--img:url(assets/sprites/Kip_spritesheet.png)"></div></div>
+        <h4>Kip</h4><p class="role cyan">The one who goes first</p>
+        <p>Purple hair, cyan hoodie, pink bat. Overslept again. Doesn't really have a plan, but he's already walking toward the problem.</p>
+      </article>
+      <article class="card panel">
+        <div class="stage"><div class="sprite idle" style="--img:url(assets/sprites/Roxy_spritesheet.png)"></div></div>
+        <h4>Roxy</h4><p class="role pink">The one who hits hard</p>
+        <p>Skater. Owns twelve boards and a drum kit nobody else is allowed to touch. Never ready on time. Always ready for a fight.</p>
+      </article>
+      <article class="card panel">
+        <div class="stage"><div class="sprite idle flip" style="--img:url(assets/sprites/Milo_spritesheet.png)"></div></div>
+        <h4>Milo</h4><p class="role green">The one with a theory</p>
+        <p>Noticed the static repeats every eleven seconds before anyone else did. Carries fourteen pencils, sharpened. Can get inside a signal.</p>
+      </article>
+    </div>
+
+    <h3 class="sub">Surge</h3>
+    <div class="cards">
+      <article class="card panel surge-card">
+        <div class="stage"><div class="sprite surge flip" style="--img:url(assets/sprites/Kip_Surge_spritesheet.png)"></div></div>
+        <h4>Surge Kip</h4><p class="role gold">×3 power, 3 rounds</p>
+        <p>The static didn't leave when the King went down. It stayed in Kip. When the Surge bar is full, it comes back out.</p>
+      </article>
+      <article class="card panel surge-card roxy">
+        <div class="stage"><div class="sprite surge" style="--img:url(assets/sprites/Roxy_Surge_spritesheet.png)"></div></div>
+        <h4>Backboard</h4><p class="role cyan">Party takes 30% damage</p>
+        <p>Roxy plants her board in front of everyone. Once per fight, nothing gets through all the way.</p>
+      </article>
+      <article class="card panel surge-card milo">
+        <div class="stage"><div class="sprite surge flip" style="--img:url(assets/sprites/Milo_Surge_spritesheet.png)"></div></div>
+        <h4>Hack</h4><p class="role green">Enemy skips its turn</p>
+        <p>Milo gets into the enemy's signal and cuts it off. Twice a fight. Bosses are harder to get into: once.</p>
+      </article>
+    </div>
+
+    <h3 class="sub">People you'll meet</h3>
+    <div class="cards">
+      <article class="card panel">
+        <div class="stage"><div class="sprite npc" style="--img:url(assets/sprites/NPCs_Oakhaven.png);--sw:288;--start:2"></div></div>
+        <h4>Biscuit</h4><p class="role gold">Good dog</p>
+        <p>Has smelled a Double Burger once and never moved on. Bring him one and he'll follow you anywhere.</p>
+      </article>
+      <article class="card panel">
+        <div class="stage"><div class="sprite npc" style="--img:url(assets/sprites/NPCs_Oakhaven.png);--sw:288;--start:0"></div></div>
+        <h4>Mayor Pibble</h4><p class="role cyan">Mayor</p>
+        <p>Won "World's Roundest Mayor" in 1987. It's the only thing he's ever won. A skater in a traffic cone just stole it.</p>
+      </article>
+      <article class="card panel">
+        <div class="stage"><div class="sprite npc" style="--img:url(assets/sprites/NPCs_Oakhaven.png);--sw:288;--start:4"></div></div>
+        <h4>DJ Byte</h4><p class="role pink">DJ, Static Zone</p>
+        <p>The only one in the Static Zone who isn't static. The King hid his mixtapes. It's been very quiet.</p>
+      </article>
+      <article class="card panel">
+        <div class="stage"><div class="sprite npc" style="--img:url(assets/sprites/NPCs_Data.png);--sw:192;--start:0"></div></div>
+        <h4>Arrow</h4><p class="role cyan">A lost cursor</p>
+        <p>Somebody dragged him onto the Data Highway and dropped him. He can only move in very straight lines.</p>
+      </article>
+    </div>
+
+    <h3 class="sub">Villains</h3>
+    <div class="cards">
+      <article class="card panel villain">
+        <div class="stage"><div class="sprite king" style="--img:url(assets/sprites/Static_King_spritesheet.png)"></div></div>
+        <h4>Static King</h4><p class="role red">On every channel</p>
+        <p>"Don't bother changing the channel. I'm on all of them."</p>
+      </article>
+      <article class="card panel villain">
+        <div class="stage"><div class="sprite enemy" style="--img:url(assets/sprites/CRT_Gremlin_spritesheet.png)"></div></div>
+        <h4>CRT-Gremlin</h4><p class="role red">Signal guard</p>
+        <p>Sits on the portal out of town. Not really mad. Mostly hungry.</p>
+      </article>
+      <article class="card panel villain">
+        <div class="stage"><div class="sprite enemy" style="--img:url(assets/sprites/Pop_Up_spritesheet.png)"></div></div>
+        <h4>Pop-Up</h4><p class="role red">Data Highway</p>
+        <p>"Are you sure you want to leave?"</p>
+      </article>
+      <article class="card panel villain">
+        <div class="stage"><div class="sprite king" style="--img:url(assets/sprites/Buffer_spritesheet.png)"></div></div>
+        <h4>The Buffer</h4><p class="role red">End of the road</p>
+        <p>"Please wait. Everything that comes down this road stops here."</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== TECHNOLOGY & STRATEGIES ===================== -->
+  <section id="tech" class="section">
+    <h2 class="section-title">How We Build: Tech &amp; Strategies</h2>
+    <p class="intro">Static Bound is built from scratch without a bloated engine—combining clean C# code, a dual-resolution renderer, and a 3D-to-pixel-art pipeline.</p>
+
+    <div class="expect-grid">
+      <article class="panel expect">
+        <span class="sprite ico item" aria-hidden="true" style="--img:url(assets/sprites/Item_Icons.png);--start:11"></span>
+        <h4>C# &amp; MonoGame (.NET 9)</h4>
+        <p>Written in modular C# on MonoGame WindowsDX12. Instead of one massive file, every town interior, frontier zone, menu, and battle system lives in its own focused module so the game compiles fast and stays easy to expand.</p>
+      </article>
+      <article class="panel expect">
+        <span class="sprite ico item" aria-hidden="true" style="--img:url(assets/sprites/Item_Icons.png);--start:10"></span>
+        <h4>Dual-Resolution Pipeline</h4>
+        <p>The world renders to a native <b>480×270</b> pixel canvas with <b>PointClamp</b> nearest-neighbor scaling (an exact 4× integer scale to 1080p), while UI panels, dialogue boxes, and fonts draw in a separate crisp <b>1920×1080</b> pass.</p>
+      </article>
+      <article class="panel expect">
+        <span class="sprite ico item" aria-hidden="true" style="--img:url(assets/sprites/Item_Icons.png);--start:12"></span>
+        <h4>3D-to-Pixel Toon Baking</h4>
+        <p>Characters and bosses are modeled in <b>Blender 5.1</b> with a 3-band constant cel shader, rendered at <b>4×</b> resolution from a 20° orthographic camera, then downsampled with a hard alpha coverage cut, a 12-color median-cut palette, and a 1px <b>#141020</b> outline.</p>
+      </article>
+      <article class="panel expect">
+        <span class="sprite ico star" aria-hidden="true" style="--img:url(assets/sprites/SaveStar_spritesheet.png)"></span>
+        <h4>2.5D Depth &amp; Y-Sorting</h4>
+        <p>Every frame, party members, followers, buildings, and props are sorted by their exact foot row (<b>maxY</b>) and grounded with oblique building shadows, drop shadows, and pulsing neon glow pools.</p>
+      </article>
+      <article class="panel expect">
+        <span class="sprite ico item" aria-hidden="true" style="--img:url(assets/sprites/Item_Icons.png);--start:5"></span>
+        <h4>Procedural Chiptune &amp; SFX</h4>
+        <p>All retro sound effects and synthwave chiptune loops are generated in code as real-time PCM audio buffers—zero external audio middleware required.</p>
+      </article>
+      <article class="panel expect">
+        <span class="sprite ico heart" aria-hidden="true" style="--img:url(assets/sprites/SoulHeart_spritesheet.png)"></span>
+        <h4>Interactive Turn Strategy</h4>
+        <p>Combat blends timed attack meters, bullet-hell soul dodging (with TP bonuses for grazing shots), party-wide Surge abilities (<b>Backboard</b>, <b>Hack</b>, and <b>TOGETHER</b>), and full pacifist <b>SPARE</b> routes.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== 2D GAME DEV TIPS ===================== -->
+  <section id="gamedev-tips" class="section">
+    <h2 class="section-title">Tips for Making Your Own 2D Game</h2>
+    <p class="intro">Want to build a 2D pixel RPG of your own? Here are six practical lessons we learned while building Static Bound.</p>
+
+    <div class="expect-grid">
+      <article class="panel expect">
+        <h4>1. Lock your virtual resolution early</h4>
+        <p>Pick a base resolution that divides evenly into 1080p—like <b>480×270</b> (4×) or <b>320×180</b> (6×)—and round camera and sprite positions to whole integers so pixels never shimmer when moving.</p>
+      </article>
+      <article class="panel expect">
+        <h4>2. Kill blurry gradients with a tight palette</h4>
+        <p>Whether you hand-pixel or pre-render from 3D, snap every sprite sheet to <b>12–16 flat colors</b> and use a hard coverage threshold on alpha edges. Soft in-between shades are what make sprites look smeared.</p>
+      </article>
+      <article class="panel expect">
+        <h4>3. Split your World pass and UI pass</h4>
+        <p>Draw your tilemaps and sprites on a low-res render target for authentic pixel art, then draw your HUD, dialogue boxes, and text at native screen resolution so reading dialogue feels effortless.</p>
+      </article>
+      <article class="panel expect">
+        <h4>4. Give players agency on both turns</h4>
+        <p>Turn-based RPGs feel ten times more alive when players time their swings on offense and actively dodge patterns on defense—plus having a non-violent <b>ACT / SPARE</b> option makes every enemy memorable.</p>
+      </article>
+      <article class="panel expect">
+        <h4>5. Keep one zone per file</h4>
+        <p>Put each area's map layout, NPCs, puzzle mechanic, and boss trigger in its own self-contained class. When your code is modular, adding five new zones doesn't risk breaking your opening town.</p>
+      </article>
+      <article class="panel expect">
+        <h4>6. Finish one walkable street first</h4>
+        <p>Don't start by coding ten menus. Build one cozy street, one house you can walk into, one funny NPC to talk to, and one battle that feels punchy. Once that five-minute loop is fun, build the rest of the world around it.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ME ===================== -->
+  <section id="about" class="section">
+    <div class="panel studio">
+      <div class="about-stage" aria-hidden="true">
+        <img src="assets/humbit_logo.png" alt="" class="px studio-logo">
+      </div>
+      <div>
+        <h2 class="section-title left">About Me</h2>
+        <p>Hi, I'm <b>Darian</b>. I'm a young solo dev, and Humbit is my studio. It's named after the hum an old TV makes.</p>
+        <p>Pixel art and <b>Earthbound</b> are what got me into games. I wanted to make something that felt like that:
+          a small town, weird enemies, friends who show up for each other. I've had the idea for Static Bound since I was a kid,
+          and once I learned C#, I started building it for real.</p>
+        <p>Why make games? Because making games is fun. That's pretty much it.</p>
+        <p>Static Bound is the first one. More games are already planned.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="sprite heart" aria-hidden="true" style="--img:url(assets/sprites/SoulHeart_spritesheet.png)"></div>
+  <p>© 2026 Humbit · Static Bound is a work in progress</p>
+</footer>
+
+<dialog id="viewer" class="viewer">
+  <img id="viewer-img" class="px" alt="">
+  <p id="viewer-cap"></p>
+  <form method="dialog"><button class="btn small">Close ✕</button></form>
+</dialog>
+
+<script>
+  // click a screenshot to view it big
+  const dlg = document.getElementById('viewer');
+  document.querySelectorAll('.shot').forEach(fig => {
+    fig.addEventListener('click', () => {
+      const img = fig.querySelector('img');
+      document.getElementById('viewer-img').src = img.src;
+      document.getElementById('viewer-img').alt = img.alt;
+      document.getElementById('viewer-cap').textContent = fig.querySelector('figcaption').textContent;
+      dlg.showModal();
+    });
+  });
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+</script>
+</body>
+</html>
