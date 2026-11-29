@@ -276,3 +276,18 @@ b { color: var(--wood-dark); }
   .biscuit { grid-template-columns: 1fr; }
   .sprite.wolf { --s: 2; }
 }
+
+/* ---------------- FAQ ---------------- */
+.faq { display: grid; gap: 14px; max-width: 860px; margin: 0 auto; }
+.faq details { padding: 0; }
+.faq summary {
+  cursor: pointer; list-style: none; padding: 16px 20px;
+  font-family: "Silkscreen", monospace; font-size: 18px; color: var(--wood-dark);
+  display: flex; justify-content: space-between; gap: 16px; align-items: center;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-size: 24px; color: var(--pink); flex-shrink: 0; }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { margin: 0; padding: 0 20px 18px; font-size: 17px; }
+.world-final { border-color: var(--red); }
+.world-final h4 { color: var(--red) !important; }

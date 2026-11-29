@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Silkscreen&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 
@@ -24,6 +24,7 @@
     <a href="#worlds">Worlds</a>
     <a href="#characters">Characters</a>
     <a href="#biscuit">Biscuit</a>
+    <a href="#faq">FAQ</a>
     <a href="#tech">How We Build</a>
     <a href="#gamedev-tips">2D Game Tips</a>
     <a href="#about">About Me</a>
@@ -182,6 +183,10 @@
         <h4>9. Starlight Orbit &amp; The Signal Source</h4>
         <p>Beam up to a low-Earth satellite ring commanded by <b>Major Tom-Cat</b>, spin up three gyroscopes while dodging solar flares, and take the orbital drop beam straight into <b>Channel 00: The First Broadcast</b>.</p>
       </article>
+      <article class="panel expect world-final">
+        <h4>10. Motorvale</h4>
+        <p>The last of the signal ran downhill and into every car radio in town. Now the cars talk, every traffic light is stuck on red, and nobody can leave. Cross the streets between the honking, switch the signal boxes back to green, and find out what's parked in the garage at the top of town. It's probably just a car.</p>
+      </article>
     </div>
   </section>
 
@@ -249,6 +254,16 @@
         <h4>Arrow</h4><p class="role cyan">A lost cursor</p>
         <p>Somebody dragged him onto the Data Highway and dropped him. He can only move in very straight lines.</p>
       </article>
+      <article class="card panel">
+        <div class="stage"><div class="sprite npc" style="--img:url(assets/sprites/NPCs_Motorvale.png);--sw:384;--start:0"></div></div>
+        <h4>Bumper</h4><p class="role cyan">Station wagon, Motorvale</p>
+        <p>Thirty-one years of driving people places. Awake for about a day. "It's a lot."</p>
+      </article>
+      <article class="card panel">
+        <div class="stage"><div class="sprite npc" style="--img:url(assets/sprites/NPCs_Motorvale.png);--sw:384;--start:2"></div></div>
+        <h4>Zippy</h4><p class="role pink">Hatchback, Motorvale</p>
+        <p>Small, fast, and missing a hubcap. Feels naked about it. Would like it back, please.</p>
+      </article>
     </div>
 
     <h3 class="sub">Villains</h3>
@@ -293,6 +308,70 @@
         <h4>The First Broadcast</h4><p class="role red">Channel 00</p>
         <p>"Good evening, Oakhaven. If I sign off, who will fill the quiet?"</p>
       </article>
+      <article class="card panel villain">
+        <div class="stage"><div class="sprite king" style="--img:url(assets/sprites/Gridlock_Car_spritesheet.png);--sw:1024;--spd:.3s"></div></div>
+        <h4>Gridlock</h4><p class="role red">Motorvale</p>
+        <p>"Is that the boss?" "Pfft. It's just a car."</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section id="faq" class="section">
+    <h2 class="section-title">FAQ</h2>
+    <div class="faq">
+      <details class="panel" open>
+        <summary>When does Static Bound come out?</summary>
+        <p>December 25, 2026, at 3:00 PM EST, on itch.io.</p>
+      </details>
+      <details class="panel">
+        <summary>How much does it cost?</summary>
+        <p>Nothing. It's free on Windows and Linux. A Mac version comes later.</p>
+      </details>
+      <details class="panel">
+        <summary>Will it come to Steam or consoles?</summary>
+        <p>It launches on itch.io first. I'd love to bring it to consoles one day, but PC comes first. If that changes, it'll be announced here and on YouTube.</p>
+      </details>
+      <details class="panel">
+        <summary>What kind of game is it?</summary>
+        <p>A story RPG in the style of Earthbound. You explore towns and strange worlds, talk to everyone, do side quests, and fight in turn-based battles where you also dodge the enemy's attacks by steering a heart through their bullets.</p>
+      </details>
+      <details class="panel">
+        <summary>Do I have to fight everyone?</summary>
+        <p>No. Every enemy can be spared. ACT to calm them down, then SPARE them. Spared enemies stick around, and you can talk to them afterwards. You can also just fight. Both are fine.</p>
+      </details>
+      <details class="panel">
+        <summary>How big is it?</summary>
+        <p>Ten worlds, each with its own puzzle, hazard and boss, plus a hometown full of side quests, an 18-bounty Quest Board, arcade minigames, gear to buy, and levels up to LV 20. There's a lot to find if you look around.</p>
+      </details>
+      <details class="panel">
+        <summary>Is it scary or violent?</summary>
+        <p>No. It's goofy and a little sad sometimes, but the fights are cartoony and nobody gets hurt for real. Most enemies are TVs, cassettes, arcade machines and cars having a bad day.</p>
+      </details>
+      <details class="panel">
+        <summary>Can I use a controller?</summary>
+        <p>Keyboard only at launch. Controller support is on the list.</p>
+      </details>
+      <details class="panel">
+        <summary>How does saving work?</summary>
+        <p>Touch a Save Star. They're all over every world. If you lose a fight, you wake up back at the last one, so you never lose much.</p>
+      </details>
+      <details class="panel">
+        <summary>Can I stream it or make videos?</summary>
+        <p>Yes, please! Let's Plays, streams, reviews and Shorts are all welcome. Tag <a href="https://www.youtube.com/@HumbitStudios">@HumbitStudios</a> so I can see them.</p>
+      </details>
+      <details class="panel">
+        <summary>Can I make fan art?</summary>
+        <p>Yes, and I'd love to see it. Two rules: don't sell it as official merch, and no sexual content of the characters. They're kids.</p>
+      </details>
+      <details class="panel">
+        <summary>Is this an official Earthbound or Undertale game?</summary>
+        <p>No. Static Bound is an original game inspired by them. It isn't connected to Nintendo, HAL Laboratory, Toby Fox, or anyone else.</p>
+      </details>
+      <details class="panel">
+        <summary>Who's making it?</summary>
+        <p>Just me, Darian, under the name Humbit. <a href="#about">More about me ▸</a></p>
+      </details>
     </div>
   </section>
 
