@@ -116,6 +116,16 @@ b { color: var(--wood-dark); }
 .features { list-style: none; padding: 0; margin: 0 auto; max-width: 760px; text-align: left; display: grid; gap: 14px; }
 .features li { display: flex; gap: 14px; align-items: flex-start; }
 .soon { margin: 26px 0 0; font-family: "Silkscreen", monospace; font-size: 16px; color: var(--green); }
+.countdown {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 6px 14px;
+  background: var(--night);
+  color: var(--gold);
+  font-family: "Silkscreen", monospace;
+  font-size: 14px;
+  box-shadow: 0 0 0 3px var(--wood-dark);
+}
 .blink { animation: blink 1s steps(1) infinite; color: var(--red); }
 @keyframes blink { 50% { opacity: 0; } }
 
